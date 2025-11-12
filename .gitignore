@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# uploaded photos (keep folder structure but ignore images)
+/public/uploads/fotos/*
+!/public/uploads/fotos/.gitkeep
